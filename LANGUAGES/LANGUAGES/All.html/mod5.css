@@ -1,0 +1,47 @@
+html{
+    background-color: rgb(138, 221, 203);
+}
+
+#header{
+    display: inline-block;
+    font-style: italic;
+}
+
+
+
+p{
+    text-align: center;
+
+}
+
+li{
+    display: inline-block;
+}
+
+#ab{
+    align-items: center;
+    text-align: center;
+    display: inline-block;
+    height: auto;
+    width: 200px;
+    padding:3px 4px 5px 6px;
+    box-sizing:content-box;
+    border: 5px solid rgb(34, 2, 63);
+    border-style: double;
+    background-color: rgb(206, 111, 253);
+    margin:2px;
+    min-width: 100px;
+    min-height: 100px;
+    border-radius: 10px;
+    vertical-align: top;
+    font-style: italic;
+    
+    
+}
+
+button{
+    background-color: rgb(137, 15, 15);
+    color: rgb(235, 230, 222);
+    font-style: italic;
+    border-radius: 5px;
+}

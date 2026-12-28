@@ -1,0 +1,69 @@
+body{
+background-color: rgb(236, 141, 174);
+}
+
+p{
+font-style: italic;    
+box-sizing: content-box;
+width:500px ;
+padding:50px;
+margin-top: 1px;
+margin-bottom: 1px;
+margin-left: 1px;
+margin-right: 1px;
+border: 9px solid rgb(54, 2, 2);
+border-style: groove;
+display: block;
+
+}
+
+#abc{
+font-style: italic;    
+box-sizing:content-box;
+width: 400px;
+padding: 50px;
+border: 9px solid rgb(6, 134, 208);
+border-style: groove;
+margin:40px auto;
+display: inline-block;
+width: 350px;
+height: 60px;
+
+}
+
+#ert{
+font-style: italic;
+box-sizing:content-box;
+width: 400px;
+padding: 50px;
+border: 7px solid rgb(167, 4, 113);
+border-style: groove;
+margin:10px 30px 40px 3px;
+/* margin mai this type is called shorthand it goes in clockwise dirrection as in top-right-bottom-left */
+
+}
+.p1{
+    position:absolute;
+    top: 100px;
+    bottom: 100px;
+}
+
+#bui{
+    background-color: azure;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    overflow: scroll;
+    font-style: italic;
+    align-content: center;
+    padding: 50px;
+
+
+
+
+
+
+
+
+
+}
